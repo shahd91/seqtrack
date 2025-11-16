@@ -9,7 +9,7 @@ import pickle
 from collections import OrderedDict
 from .base_video_dataset import BaseVideoDataset
 from lib.train.data import jpeg4py_loader
-from lib.train.admin import env_settings
+
 #shahd
 
 class Lasot(BaseVideoDataset):
